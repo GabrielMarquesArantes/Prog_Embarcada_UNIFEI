@@ -1,0 +1,3 @@
+• MPLABX (versão 6.10+)
+• Compilador XC8 (versão 2.41+)
+• PICSimLab (versão 0.9.1)
